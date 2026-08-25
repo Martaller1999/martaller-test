@@ -1,22 +1,12 @@
 package main
 
-import (
-	"fmt"
-	"martaller/feature1"
-)
-
-//import "os"
+import "os"
 
 func main() {
-	fmt.Println("hello, git")
-	feature1.Feature1()
+	_, err := os.Create("out/newfile.txt")
 
-	/*
-		 	val := os.Getenv("phone_number")
-			if val != "" {
-				fmt.Println("val:", val)
-			} else {
-				fmt.Println("Переменная val не задана!")
-			}
-	*/
+	if err != nil {
+		panic(err)
+	}
+
 }
